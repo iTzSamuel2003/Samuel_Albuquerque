@@ -1,32 +1,17 @@
 # Olá, meu nome é Samuel de Albuquerque Borges! 👋
 
-<br>
+Desenvolvedor de software júnior (Python e TypeScript) e estudante de **Engenharia de Software**, em Campo Grande/MS. Construo soluções com IA generativa, agentes e automações.
 
-Sou um entusiasta de tecnologia de 21 anos, atualmente no início da minha jornada acadêmica no curso de **Engenharia de Software**. Estou construindo meu caminho no mundo do desenvolvimento, com o objetivo de transformar ideias em realidade através do código.
-
-Estou ativamente em busca da minha primeira oportunidade profissional, seja em um estágio, vaga júnior ou projetos freelancer, onde eu possa aprender, colaborar e agregar valor.
-
-<br>
-
----
-
-## 🚀 Sobre Mim
-
-- 🎓 Cursando **Engenharia de Software**
-- 🌱 Focado em aprender e dominar novas tecnologias.
-- 💼 Procurando por oportunidades para iniciar minha carreira na área de tecnologia.
-- 🎯 Objetivo: Construir um portfólio com projetos práticos e relevantes.
+Meus projetos estão descritos no [meu perfil](https://github.com/iTzSamuel2003).
 
 ---
 
 ## 🛠️ Tecnologias e Ferramentas
 
-Aqui estão algumas das tecnologias com as quais estou iniciando meus estudos. Esta seção estará sempre em construção!
-
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,vscode,python,javascript,html,css" />
-    </a>
+    <img src="https://skillicons.dev/icons?i=py,ts,js,django,fastapi,nextjs,react,postgres,mongodb,redis,git,vercel" />
+  </a>
 </p>
 
 ---
